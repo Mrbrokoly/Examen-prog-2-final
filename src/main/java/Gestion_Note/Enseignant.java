@@ -7,4 +7,12 @@ public class Enseignant extends Person{
         super(id, email, numero_tel, nom, prenom, date_naissance);
         Specialiter = specialiter;
     }
+
+    public String getSpecialiter() {
+        return Specialiter;
+    }
+
+    public void setSpecialiter(String specialiter) {
+        Specialiter = specialiter;
+    }
 }

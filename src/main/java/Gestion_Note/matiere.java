@@ -12,4 +12,36 @@ public class matiere {
         this.credits = credits;
         this.enseignant_ducours = enseignant_ducours;
     }
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public label getLabel() {
+        return Label;
+    }
+
+    public void setLabel(label label) {
+        Label = label;
+    }
+
+    public int getCredits() {
+        return credits;
+    }
+
+    public void setCredits(int credits) {
+        this.credits = credits;
+    }
+
+    public Enseignant getEnseignant_ducours() {
+        return enseignant_ducours;
+    }
+
+    public void setEnseignant_ducours(Enseignant enseignant_ducours) {
+        this.enseignant_ducours = enseignant_ducours;
+    }
 }

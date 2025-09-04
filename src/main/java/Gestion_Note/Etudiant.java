@@ -9,4 +9,20 @@ public class Etudiant extends Person{
         Groupe = groupe;
         this.tuteurs = tuteurs;
     }
+
+    public String getGroupe() {
+        return Groupe;
+    }
+
+    public void setGroupe(String groupe) {
+        Groupe = groupe;
+    }
+
+    public Tuteurs getTuteurs() {
+        return tuteurs;
+    }
+
+    public void setTuteurs(Tuteurs tuteurs) {
+        this.tuteurs = tuteurs;
+    }
 }
